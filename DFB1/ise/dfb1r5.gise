@@ -41,7 +41,6 @@
     <file xil_pn:fileType="FILE_FITTER_REPORT" xil_pn:name="dfb1r5.rpt"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_STX" xil_pn:name="dfb1r5.stx"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_REPORT" xil_pn:name="dfb1r5.syr"/>
-    <file xil_pn:fileType="FILE_FITTER_REPORT" xil_pn:name="dfb1r5.tim"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_VM6" xil_pn:name="dfb1r5.vm6"/>
     <file xil_pn:fileType="FILE_FITTER_REPORT" xil_pn:name="dfb1r5.xml"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST" xil_pn:name="dfb1r5.xst"/>
@@ -51,13 +50,38 @@
     <file xil_pn:fileType="FILE_PAD_EXCEL_REPORT" xil_pn:name="dfb1r5_pad.csv"/>
     <file xil_pn:fileType="FILE_HTML" xil_pn:name="dfb1r5_summary.html"/>
     <file xil_pn:fileType="FILE_XRPT" xil_pn:name="dfb1r5_xst.xrpt"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NGDBUILD_LOG" xil_pn:name="sdram.bld"/>
+    <file xil_pn:fileType="FILE_CMD_LOG" xil_pn:name="sdram.cmd_log"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_GYD" xil_pn:name="sdram.gyd"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_JEDEC" xil_pn:name="sdram.jed"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_LSO" xil_pn:name="sdram.lso"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_MFD" xil_pn:name="sdram.mfd"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NGA" xil_pn:name="sdram.nga"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NGC" xil_pn:name="sdram.ngc"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NGD" xil_pn:name="sdram.ngd"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NGR" xil_pn:name="sdram.ngr"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_PNX" xil_pn:name="sdram.pnx"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="sdram.prj"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_STX" xil_pn:name="sdram.stx"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_REPORT" xil_pn:name="sdram.syr"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_VM6" xil_pn:name="sdram.vm6"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST" xil_pn:name="sdram.xst"/>
+    <file xil_pn:fileType="FILE_XRPT" xil_pn:name="sdram_xst.xrpt"/>
     <file xil_pn:fileType="FILE_FITTER_REPORT" xil_pn:name="webtalk_pn.xml"/>
     <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="xlnx_auto_0_xdb"/>
     <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="xst"/>
   </files>
 
   <transforms xmlns="http://www.xilinx.com/XMLSchema">
-    <transform xil_pn:end_ts="1780868407" xil_pn:in_ck="-2491592198554570807" xil_pn:name="TRANEXT_xstsynthesize_xc9500xl" xil_pn:prop_ck="-4624210250478646160" xil_pn:start_ts="1780868401">
+    <transform xil_pn:end_ts="1789158006" xil_pn:name="TRAN_copyInitialToXSTAbstractSynthesis" xil_pn:start_ts="1789158006">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1789159150" xil_pn:name="TRAN_schematicsToHdl" xil_pn:prop_ck="-343286323585787285" xil_pn:start_ts="1789159150">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1789160683" xil_pn:in_ck="-2491592198554570807" xil_pn:name="TRANEXT_xstsynthesize_xc9500xl" xil_pn:prop_ck="-4624210250478646160" xil_pn:start_ts="1789160678">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="WarningsGenerated"/>
       <status xil_pn:value="ReadyToRun"/>
@@ -70,14 +94,15 @@
       <outfile xil_pn:name="dfb1r5.syr"/>
       <outfile xil_pn:name="dfb1r5.xst"/>
       <outfile xil_pn:name="dfb1r5_xst.xrpt"/>
+      <outfile xil_pn:name="sdram.ngr"/>
       <outfile xil_pn:name="webtalk_pn.xml"/>
       <outfile xil_pn:name="xst"/>
     </transform>
-    <transform xil_pn:end_ts="1780864401" xil_pn:in_ck="4788846534670608" xil_pn:name="TRAN_compileBCD2" xil_pn:prop_ck="5069202361411751878" xil_pn:start_ts="1780864401">
+    <transform xil_pn:end_ts="1789159156" xil_pn:in_ck="4788846534670608" xil_pn:name="TRAN_compileBCD2" xil_pn:prop_ck="5069202361411751878" xil_pn:start_ts="1789159156">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
     </transform>
-    <transform xil_pn:end_ts="1780868410" xil_pn:in_ck="-5677718007004063398" xil_pn:name="TRAN_ngdbuild" xil_pn:prop_ck="6932115226421322529" xil_pn:start_ts="1780868407">
+    <transform xil_pn:end_ts="1789160688" xil_pn:in_ck="-8302620635007080745" xil_pn:name="TRAN_ngdbuild" xil_pn:prop_ck="6932115226421322529" xil_pn:start_ts="1789160683">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
       <outfile xil_pn:name="_ngo"/>
@@ -86,7 +111,7 @@
       <outfile xil_pn:name="dfb1r5.ngd"/>
       <outfile xil_pn:name="dfb1r5_ngdbuild.xrpt"/>
     </transform>
-    <transform xil_pn:end_ts="1780868417" xil_pn:in_ck="4788846534663115" xil_pn:name="TRANEXT_vm6File_xc9500xl" xil_pn:prop_ck="-720626760070067959" xil_pn:start_ts="1780868410">
+    <transform xil_pn:end_ts="1789160695" xil_pn:in_ck="-1848961349879236503" xil_pn:name="TRANEXT_vm6File_xc9500xl" xil_pn:prop_ck="-720626760070067959" xil_pn:start_ts="1789160688">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="WarningsGenerated"/>
       <status xil_pn:value="ReadyToRun"/>
@@ -96,13 +121,12 @@
       <outfile xil_pn:name="dfb1r5.pad"/>
       <outfile xil_pn:name="dfb1r5.pnx"/>
       <outfile xil_pn:name="dfb1r5.rpt"/>
-      <outfile xil_pn:name="dfb1r5.tim"/>
       <outfile xil_pn:name="dfb1r5.vm6"/>
       <outfile xil_pn:name="dfb1r5.xml"/>
       <outfile xil_pn:name="dfb1r5_build.xml"/>
       <outfile xil_pn:name="dfb1r5_pad.csv"/>
     </transform>
-    <transform xil_pn:end_ts="1780868418" xil_pn:in_ck="4788846534671979" xil_pn:name="TRANEXT_crtProg_xc9500" xil_pn:prop_ck="-6294026017969277533" xil_pn:start_ts="1780868417">
+    <transform xil_pn:end_ts="1789160696" xil_pn:in_ck="-1437569952140316247" xil_pn:name="TRANEXT_crtProg_xc9500" xil_pn:prop_ck="-6294026017969277533" xil_pn:start_ts="1789160695">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
       <outfile xil_pn:name="dfb1r5.jed"/>
@@ -112,6 +136,7 @@
       <status xil_pn:value="WarningsGenerated"/>
       <status xil_pn:value="ReadyToRun"/>
       <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="InputAdded"/>
       <status xil_pn:value="InputChanged"/>
     </transform>
   </transforms>
