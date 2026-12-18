@@ -141,7 +141,7 @@ ARBDFB1 arbdfb1 (
 	.STATE(state)
 );
 
-wire fpu = AS | {FC,A[19:16]} != 7'b1110010; // co-processor decode
+wire fpu = AS | {FC,A[19:13]} != 10'b1110010001; // co-processor decode, ID1 only
 wire ttram_access = ~DISABLE_ALTRAM | ( A[27:24] == 'hF | A[27:24] == 'h0 );
 wire rom_access =  ~DISABLE_FLASH_ROM | A[27:20] != 8'h0E; // Flash ROM
 wire dsp_access = A[27:8] != 20'h0FFA2;
